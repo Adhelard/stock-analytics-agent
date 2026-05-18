@@ -1,0 +1,10 @@
+langgraph
+langchain-core
+langchain-openai
+yfinance
+pandas
+openpyxl
+tabulate
+sqlalchemy
+psycopg2-binary  # Driver PostgreSQL untuk SQLAlchemy
+python-dotenv    # Untuk membaca file .env
